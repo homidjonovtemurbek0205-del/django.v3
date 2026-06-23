@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Global News</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>Global News</h1> 
+        <nav>
+            <a href="{% url 'home' %}">Barcha yangiliklar</a> 
+            <a href="{% url 'sport' %}">Sport</a> 
+            <a href="{% url 'technology' %}">Texnologiya</a> 
+            <a href="{% url 'politics' %}">Siyosat</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Global News. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
